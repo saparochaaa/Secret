@@ -1,8 +1,8 @@
 const messages = [
   "Thank you for always being there for me 🤗",
   "Thank you for all the laughs and memories",
-  "I’m grateful to have friends like you in my life 🌟",
-  "You can lean on me anytime",
+  "I’m grateful to have friends like you in my life rawr 🌟",
+  "You can lean on me anytime hmmm (don't be shy shy shy)",
   "You’re appreciated more than you know 💙✨"
 ];
 
