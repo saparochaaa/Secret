@@ -1,9 +1,9 @@
 const messages = [
   "Thank you for always being there for me 🤗",
-  "Thank you for all the laughs and memories",
   "I’m grateful to have friends like you in my life 🌟",
   "Lastly, in the middle of your busy days don't forget to take care of yourself, and get enough rest.",
-  "Always remember that you are valued and loved 💙✨"
+  "Happt Valentine's Daay💜💜💜",
+  "Always remember that you are valued and loved✨"
 ];
 
 let index = 0;
@@ -49,4 +49,5 @@ function createHeart() {
 }
 
 setInterval(createHeart, 900);
+
 
